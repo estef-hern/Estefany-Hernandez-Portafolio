@@ -157,7 +157,7 @@ h2 {
             rgba(26, 28, 29, 0.242),
             rgba(96, 100, 103, 0.222)
         ),
-        url("/assets/still-life-books-versus-technology.jpg");
+        url("assets/hero-fondo.jpg");
 
     background-size: cover;
     background-position: center;
@@ -203,6 +203,10 @@ h2 {
     gap: 100px;
 
     scroll-margin-top: 90px;
+    background-image: url("./assets/Fondo-aboutme3.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .about-content {
